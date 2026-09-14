@@ -1,17 +1,17 @@
 {
-	"geode": "5.0.0-beta.4",
+	"geode": "5.10.1",
 	"gd": {
 		"android": "2.2081",
 		"mac": "2.2081",
 		"win": "2.2081",
 		"ios": "2.2081"
 	},
-	"version": "v1.3.4",
+	"version": "v1.3.5",
 	"id": "alphalaneous_raydeeux.changefont19",
 	"name": "ChangeFont19",
 	"developer": "RayDeeUx",
 	"description": "Changes Font 19 in Geometry Dash to the official Minecraft font.",
-	"repository": "https://github.com/RayDeeUx/ChangeFont19",
+	"repository": "https://codeberg.org/RayDeeUx/ChangeFont19",
 	"early-load": true,
 	"resources": {
 		"files": [
