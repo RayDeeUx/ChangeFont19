@@ -99,7 +99,7 @@ class $modify(CCLabelBMFont) {
 	}
 	#ifndef GEODE_IS_IOS
 	void setFntFile(const char* fntFile) {
-		if (!prefix.empty() && strcmp(fntFile, "gjFont18.fnt") == 0 && Mod::get()->getSettingValue<std::string>("fontStyleAggression") == "Levels + Mods") {
+		if (!prefix.empty() && static_cast<std::string>(fntFile) == "gjFont18.fnt" && Mod::get()->getSettingValue<std::string>("fontStyleAggression") == "Levels + Mods") {
 			return CCLabelBMFont::setFntFile(getFnt());
 		}
 		CCLabelBMFont::setFntFile(fntFile);
