@@ -1,4 +1,6 @@
 # ChangeFont19 Changelog
+## v1.3.6
+- 2.2091 as a game update was a net negative.
 ## v1.3.5
 - Minor refactors.
 ## v1.3.2, v1.3.3, and v1.3.4

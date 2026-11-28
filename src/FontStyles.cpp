@@ -62,7 +62,7 @@ const char* getFnt() {
 
 $on_mod(Loaded) {
 	const std::string& fontStyle = Mod::get()->getSettingValue<std::string>("fontStyle");
-	const std::string& resourcesDir = geode::utils::string::pathToString(Mod::get()->getResourcesDir());
+	const std::string& resourcesDir = Mod::get()->getResourcesDir().string();
 	prefix = settingToPrefix.contains(fontStyle) ? settingToPrefix.find(fontStyle)->second : "";
 	log::info("setting: {}", fontStyle);
 	log::info("prefix: {}", prefix);
